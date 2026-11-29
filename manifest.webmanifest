@@ -1,0 +1,12 @@
+{
+  "name": "数据库故障诊断专家系统",
+  "short_name": "DBA 排障专家",
+  "description": "DBA 排障助手 · 故障定位 / 排查步骤 / 修复与预防",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071a1f",
+  "theme_color": "#2dd4bf",
+  "lang": "zh-CN",
+  "icons": []
+}
